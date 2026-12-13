@@ -2,7 +2,7 @@
 
 # Python · Two Web Scraping Studies
 
-![Python](https://img.shields.io/badge/Python-2E6795?style=flat-square) ![Beautifulsoup](https://img.shields.io/badge/Beautifulsoup-343F50?style=flat-square) ![Pysimplegui](https://img.shields.io/badge/Pysimplegui-485767?style=flat-square)
+![Python](https://img.shields.io/badge/Python-2E6795?style=flat-square) ![Beautiful Soup](https://img.shields.io/badge/Beautiful%20Soup-343F50?style=flat-square) ![PySimpleGUI](https://img.shields.io/badge/PySimpleGUI-485767?style=flat-square)
 
 **Two approaches to reading structured information from web pages, with a desktop currency lookup and a Hebrew sports schedule.**
 
